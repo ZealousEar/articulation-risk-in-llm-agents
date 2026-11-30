@@ -2,6 +2,12 @@
 
 MSc dissertation, University of Bristol, 2026, Farhad Chichgar.
 
+<p align="center">
+  <a href="https://zealousear.github.io/articulation-risk-in-llm-agents/thesis.pdf" target="_blank"><img src="https://img.shields.io/badge/Read_the_thesis-PDF_in_your_browser-2ea44f?style=for-the-badge" alt="Read the thesis: PDF in your browser" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/ZealousEar/articulation-risk-in-llm-agents/raw/main/thesis.pdf" target="_blank"><img src="https://img.shields.io/badge/Download-thesis.pdf-1f6feb?style=for-the-badge" alt="Download thesis.pdf" height="44"></a>
+</p>
+
 ## Summary
 
 Working with LLM agents made me think about the optimal ways of prompting them, in terms of instructions and how we convey them. It felt like a black box, so I wanted to understand them more intuitively, or rather put some empirical grounding behind behaviours we feel are intuitive when interacting with LLMs. I took this curiosity into my Master's thesis, which was a sensitivity study on the 'Articulation Risk of LLM Trading Agents'. I wrote seven mandates (trading instructions, like a portfolio manager might give to his analysts), each in eight different phrasings (bulleted lists, paragraphs, terse, memo, etc.), while keeping every requirement phrase word for word. It was an interesting result, as the noise averaged out when I reran the LLMs over 2,000+ calls, but the phrasing's effect didn't, and yet I could only ever show to what extent the portfolio moved, never why.
