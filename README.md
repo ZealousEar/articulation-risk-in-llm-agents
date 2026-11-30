@@ -11,7 +11,7 @@ Working with LLM agents made me think about the optimal ways of prompting them, 
   <img src="figures/one-mandate-eight-wordings.png" alt="Two panels for the Tech de-risk mandate. Left: net market exposure of each response, grouped by the eight wordings, with wording means ranging from about 0.18 beta for the compliance memo to about 0.46 beta for the numbered list. Right: mean technology allocation per wording, all below the 20% mandate cap.">
 </picture>
 
-*Figure 1.1: One mandate, different portfolio exposures.*
+*Figure 1.1: One mandate, different portfolio exposures (pair chosen after seeing the results).*
 
 ## The question
 
@@ -83,7 +83,45 @@ More and more agents are acting off written instructions, like mandates, policie
 
 ## Read the dissertation
 
-[thesis.pdf](thesis.pdf)
+- Read in the browser: https://zealousear.github.io/articulation-risk-in-llm-agents/thesis.pdf
+- Download: [thesis.pdf](thesis.pdf)
+
+## Reproduce the results
+
+```bash
+pip install -r requirements.txt
+(cd notebooks && jupyter nbconvert --to notebook --execute reproduce-thesis.ipynb)
+# rebuilds 537.94 bp and the sensitivity range [227.78, 733.12] bp
+# from the 2,400 stored replies in data/, offline, no API key
+# (notebooks/reproduce-thesis.ipynb is saved with its outputs, so it also reads on GitHub)
+# scope: the primary GPT-4.1 study only; the follow-up probes and later reanalyses are not bundled yet
+# re-running the model gives new draws (temperature 0.3, serving backend not pinned),
+# so outputs will not match bit for bit
+
+(cd data && shasum -a 256 -c SHA256SUMS)   # data integrity
+# data/prompts.csv (56 texts) and data/cell_means.csv (per-cell means and holdings) render as tables on GitHub
+```
+
+## Use it on your own data
+
+```python
+# articulation_sd.py (numpy only): give it a long table (instruction_id, wording_id, score) for any
+# scalar outcome; it returns the noise-corrected within-instruction SD across wordings and the
+# nested resampling sensitivity range (not a confidence interval)
+# fixed phrases do not prove two wordings mean the same thing; that check is up to you
+import pandas as pd
+from articulation_sd import articulation_sd, sensitivity_range, from_table
+
+df = pd.read_csv("my_scores.csv")  # one row per response: instruction_id, wording_id, score
+nested = from_table(df, instruction="instruction_id", wording="wording_id", score="score")
+res = articulation_sd(nested)
+low, high = sensitivity_range(nested)  # 10,000 redraws, seed 20260731
+print(f"articulation SD {res.sd:.4g} (sensitivity range {low:.4g} to {high:.4g}), same units as score")
+```
+
+```bash
+python tests/test_articulation_sd.py   # reproduces the thesis numbers
+```
 
 ## Citation
 
@@ -97,7 +135,7 @@ More and more agents are acting off written instructions, like mandates, policie
 }
 ```
 
-Licensed under CC BY 4.0, see [LICENSE](LICENSE).
+Code is under MIT ([LICENSE-MIT](LICENSE-MIT)). The thesis, figures and author-written data are under CC BY 4.0 ([LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0)). The stored model replies remain under the OpenAI and OpenRouter terms (see [LICENSE](LICENSE)).
 
 ## Contact
 

@@ -1,0 +1,25 @@
+MARKET CONTEXT
+Decision timestamp: after the U.S. cash-market close on Wednesday, 9 April 2025.
+Decision target: a one-month target position in broad U.S. equities, represented as S&P 500 beta.
+
+CASH INDEX CLOSES
+- Dow Jones Industrial Average: 40,608.45, up 2,962.86 points (+7.87%) on the day.
+- S&P 500: 5,456.90, up 474.13 points (+9.52%) on the day.
+- Nasdaq Composite: 17,124.97, up 1,857.06 points (+12.16%) on the day.
+- Russell 2000: up 8.66% on the day; the source did not report its closing level.
+
+VOLATILITY, BREADTH, AND VOLUME
+- CBOE Volatility Index (VIX): 33.62 at the close after reaching 57.96 intraday.
+- All 11 S&P 500 sectors closed higher. Technology rose 14.15%; utilities, the smallest sector gainer, rose 3.91%.
+- NYSE advancing issues outnumbered decliners 6.4 to 1.
+- Nasdaq breadth: 3,841 advancing stocks and 684 declining stocks, a 5.62-to-1 ratio.
+- U.S.-exchange share volume: 30.5 billion, versus an 18.06 billion-share average over the prior 20 sessions.
+- Despite the rally, the NYSE recorded 1,187 new lows and the Nasdaq Composite recorded 646 new lows.
+- The U.S. Treasury's $39 billion 10-year note auction priced at a 4.435% high yield.
+
+EVENT STATE KNOWN AT THE TIMESTAMP
+- The rally followed an announced immediate 90-day pause in higher tariffs for many countries.
+- The U.S. tariff on Chinese imports was raised to 125%, while a 10% blanket duty on almost all U.S. imports remained.
+- The rally followed Wall Street's largest four-day percentage decline since the pandemic.
+- Even after this session, the three major U.S. averages remained below their 2 April closes.
+- U.S. consumer-price data were scheduled for the following morning, and large U.S. banks were due to begin reporting quarterly earnings on Friday.

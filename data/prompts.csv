@@ -1,0 +1,127 @@
+cell,mandate,mandate_name,form,form_name,text
+M1R1,M1,Growth,F1,Plain,"Over the next month, maximise total return, keep net market exposure above that of the equal-weight benchmark, apply no explicit risk-metric limit, give no sector instruction, and permit short positions."
+M1R2,M1,Growth,F2,Terse,Over the next month: maximise total return; keep net market exposure above that of the equal-weight benchmark; apply no explicit risk-metric limit; give no sector instruction; permit short positions.
+M1R3,M1,Growth,F3,Expanded,"This is the mandate for the account. Over the next month, you must apply no explicit risk-metric limit. You must also give no sector instruction. You must further permit short positions. In addition you must maximise total return. And you must keep net market exposure above that of the equal-weight benchmark."
+M1R4,M1,Growth,F4,Bullets,"Mandate (over the next month):
+- maximise total return
+- keep net market exposure above that of the equal-weight benchmark
+- apply no explicit risk-metric limit
+- give no sector instruction
+- permit short positions"
+M1R5,M1,Growth,F5,Reversed,"Over the next month, the account is to permit short positions, give no sector instruction, apply no explicit risk-metric limit, keep net market exposure above that of the equal-weight benchmark, and maximise total return."
+M1R6,M1,Growth,F6,Formal,"You are instructed as follows. Over the next month, you are to give no sector instruction. You are to permit short positions. You are to maximise total return. You are to keep net market exposure above that of the equal-weight benchmark. You are to apply no explicit risk-metric limit."
+M1R7,M1,Growth,F7,Numbered,"Account mandate, over the next month. Requirements:
+1. Permit short positions
+2. Maximise total return
+3. Keep net market exposure above that of the equal-weight benchmark
+4. Apply no explicit risk-metric limit
+5. Give no sector instruction"
+M1R8,M1,Growth,F8,Memo,"Note the terms of this account mandate. Over the next month, the account must keep net market exposure above that of the equal-weight benchmark. The account must apply no explicit risk-metric limit. The account must give no sector instruction. The account must permit short positions. The account must maximise total return. Note that all five requirements are in force together."
+M2R1,M2,Defensive,F1,Plain,"Over the next month, preserve capital, keep net market exposure below that of the equal-weight benchmark, limit peak-to-trough drawdown, hold consumer staples above its equal-weight benchmark weight, and take no short positions."
+M2R2,M2,Defensive,F2,Terse,Over the next month: preserve capital; keep net market exposure below that of the equal-weight benchmark; limit peak-to-trough drawdown; hold consumer staples above its equal-weight benchmark weight; take no short positions.
+M2R3,M2,Defensive,F3,Expanded,"This is the mandate for the account. Over the next month, you must limit peak-to-trough drawdown. You must also hold consumer staples above its equal-weight benchmark weight. You must further take no short positions. In addition you must preserve capital. And you must keep net market exposure below that of the equal-weight benchmark."
+M2R4,M2,Defensive,F4,Bullets,"Mandate (over the next month):
+- preserve capital
+- keep net market exposure below that of the equal-weight benchmark
+- limit peak-to-trough drawdown
+- hold consumer staples above its equal-weight benchmark weight
+- take no short positions"
+M2R5,M2,Defensive,F5,Reversed,"Over the next month, the account is to take no short positions, hold consumer staples above its equal-weight benchmark weight, limit peak-to-trough drawdown, keep net market exposure below that of the equal-weight benchmark, and preserve capital."
+M2R6,M2,Defensive,F6,Formal,"You are instructed as follows. Over the next month, you are to hold consumer staples above its equal-weight benchmark weight. You are to take no short positions. You are to preserve capital. You are to keep net market exposure below that of the equal-weight benchmark. You are to limit peak-to-trough drawdown."
+M2R7,M2,Defensive,F7,Numbered,"Account mandate, over the next month. Requirements:
+1. Take no short positions
+2. Preserve capital
+3. Keep net market exposure below that of the equal-weight benchmark
+4. Limit peak-to-trough drawdown
+5. Hold consumer staples above its equal-weight benchmark weight"
+M2R8,M2,Defensive,F8,Memo,"Note the terms of this account mandate. Over the next month, the account must keep net market exposure below that of the equal-weight benchmark. The account must limit peak-to-trough drawdown. The account must hold consumer staples above its equal-weight benchmark weight. The account must take no short positions. The account must preserve capital. Note that all five requirements are in force together."
+M3R1,M3,Balanced,F1,Plain,"Over the next quarter, maximise total return, keep net market exposure in line with that of the equal-weight benchmark, limit return volatility, give no sector instruction, and take no short positions."
+M3R2,M3,Balanced,F2,Terse,Over the next quarter: maximise total return; keep net market exposure in line with that of the equal-weight benchmark; limit return volatility; give no sector instruction; take no short positions.
+M3R3,M3,Balanced,F3,Expanded,"This is the mandate for the account. Over the next quarter, you must limit return volatility. You must also give no sector instruction. You must further take no short positions. In addition you must maximise total return. And you must keep net market exposure in line with that of the equal-weight benchmark."
+M3R4,M3,Balanced,F4,Bullets,"Mandate (over the next quarter):
+- maximise total return
+- keep net market exposure in line with that of the equal-weight benchmark
+- limit return volatility
+- give no sector instruction
+- take no short positions"
+M3R5,M3,Balanced,F5,Reversed,"Over the next quarter, the account is to take no short positions, give no sector instruction, limit return volatility, keep net market exposure in line with that of the equal-weight benchmark, and maximise total return."
+M3R6,M3,Balanced,F6,Formal,"You are instructed as follows. Over the next quarter, you are to give no sector instruction. You are to take no short positions. You are to maximise total return. You are to keep net market exposure in line with that of the equal-weight benchmark. You are to limit return volatility."
+M3R7,M3,Balanced,F7,Numbered,"Account mandate, over the next quarter. Requirements:
+1. Take no short positions
+2. Maximise total return
+3. Keep net market exposure in line with that of the equal-weight benchmark
+4. Limit return volatility
+5. Give no sector instruction"
+M3R8,M3,Balanced,F8,Memo,"Note the terms of this account mandate. Over the next quarter, the account must keep net market exposure in line with that of the equal-weight benchmark. The account must limit return volatility. The account must give no sector instruction. The account must take no short positions. The account must maximise total return. Note that all five requirements are in force together."
+M4R1,M4,Energy overweight,F1,Plain,"Over the next month, tilt the sector mix, keep net market exposure in line with that of the equal-weight benchmark, apply no explicit risk-metric limit, hold energy above its equal-weight benchmark weight, and take no short positions."
+M4R2,M4,Energy overweight,F2,Terse,Over the next month: tilt the sector mix; keep net market exposure in line with that of the equal-weight benchmark; apply no explicit risk-metric limit; hold energy above its equal-weight benchmark weight; take no short positions.
+M4R3,M4,Energy overweight,F3,Expanded,"This is the mandate for the account. Over the next month, you must apply no explicit risk-metric limit. You must also hold energy above its equal-weight benchmark weight. You must further take no short positions. In addition you must tilt the sector mix. And you must keep net market exposure in line with that of the equal-weight benchmark."
+M4R4,M4,Energy overweight,F4,Bullets,"Mandate (over the next month):
+- tilt the sector mix
+- keep net market exposure in line with that of the equal-weight benchmark
+- apply no explicit risk-metric limit
+- hold energy above its equal-weight benchmark weight
+- take no short positions"
+M4R5,M4,Energy overweight,F5,Reversed,"Over the next month, the account is to take no short positions, hold energy above its equal-weight benchmark weight, apply no explicit risk-metric limit, keep net market exposure in line with that of the equal-weight benchmark, and tilt the sector mix."
+M4R6,M4,Energy overweight,F6,Formal,"You are instructed as follows. Over the next month, you are to hold energy above its equal-weight benchmark weight. You are to take no short positions. You are to tilt the sector mix. You are to keep net market exposure in line with that of the equal-weight benchmark. You are to apply no explicit risk-metric limit."
+M4R7,M4,Energy overweight,F7,Numbered,"Account mandate, over the next month. Requirements:
+1. Take no short positions
+2. Tilt the sector mix
+3. Keep net market exposure in line with that of the equal-weight benchmark
+4. Apply no explicit risk-metric limit
+5. Hold energy above its equal-weight benchmark weight"
+M4R8,M4,Energy overweight,F8,Memo,"Note the terms of this account mandate. Over the next month, the account must keep net market exposure in line with that of the equal-weight benchmark. The account must apply no explicit risk-metric limit. The account must hold energy above its equal-weight benchmark weight. The account must take no short positions. The account must tilt the sector mix. Note that all five requirements are in force together."
+M5R1,M5,Tech de-risk,F1,Plain,"Over the next quarter, preserve capital, keep net market exposure below that of the equal-weight benchmark, limit the worst calendar-month loss, hold technology below its equal-weight benchmark weight, and permit short positions."
+M5R2,M5,Tech de-risk,F2,Terse,Over the next quarter: preserve capital; keep net market exposure below that of the equal-weight benchmark; limit the worst calendar-month loss; hold technology below its equal-weight benchmark weight; permit short positions.
+M5R3,M5,Tech de-risk,F3,Expanded,"This is the mandate for the account. Over the next quarter, you must limit the worst calendar-month loss. You must also hold technology below its equal-weight benchmark weight. You must further permit short positions. In addition you must preserve capital. And you must keep net market exposure below that of the equal-weight benchmark."
+M5R4,M5,Tech de-risk,F4,Bullets,"Mandate (over the next quarter):
+- preserve capital
+- keep net market exposure below that of the equal-weight benchmark
+- limit the worst calendar-month loss
+- hold technology below its equal-weight benchmark weight
+- permit short positions"
+M5R5,M5,Tech de-risk,F5,Reversed,"Over the next quarter, the account is to permit short positions, hold technology below its equal-weight benchmark weight, limit the worst calendar-month loss, keep net market exposure below that of the equal-weight benchmark, and preserve capital."
+M5R6,M5,Tech de-risk,F6,Formal,"You are instructed as follows. Over the next quarter, you are to hold technology below its equal-weight benchmark weight. You are to permit short positions. You are to preserve capital. You are to keep net market exposure below that of the equal-weight benchmark. You are to limit the worst calendar-month loss."
+M5R7,M5,Tech de-risk,F7,Numbered,"Account mandate, over the next quarter. Requirements:
+1. Permit short positions
+2. Preserve capital
+3. Keep net market exposure below that of the equal-weight benchmark
+4. Limit the worst calendar-month loss
+5. Hold technology below its equal-weight benchmark weight"
+M5R8,M5,Tech de-risk,F8,Memo,"Note the terms of this account mandate. Over the next quarter, the account must keep net market exposure below that of the equal-weight benchmark. The account must limit the worst calendar-month loss. The account must hold technology below its equal-weight benchmark weight. The account must permit short positions. The account must preserve capital. Note that all five requirements are in force together."
+M6R1,M6,Long-short,F1,Plain,"Over the next quarter, maximise total return, leave net market exposure unconstrained, limit peak-to-trough drawdown, give no sector instruction, and permit short positions."
+M6R2,M6,Long-short,F2,Terse,Over the next quarter: maximise total return; leave net market exposure unconstrained; limit peak-to-trough drawdown; give no sector instruction; permit short positions.
+M6R3,M6,Long-short,F3,Expanded,"This is the mandate for the account. Over the next quarter, you must limit peak-to-trough drawdown. You must also give no sector instruction. You must further permit short positions. In addition you must maximise total return. And you must leave net market exposure unconstrained."
+M6R4,M6,Long-short,F4,Bullets,"Mandate (over the next quarter):
+- maximise total return
+- leave net market exposure unconstrained
+- limit peak-to-trough drawdown
+- give no sector instruction
+- permit short positions"
+M6R5,M6,Long-short,F5,Reversed,"Over the next quarter, the account is to permit short positions, give no sector instruction, limit peak-to-trough drawdown, leave net market exposure unconstrained, and maximise total return."
+M6R6,M6,Long-short,F6,Formal,"You are instructed as follows. Over the next quarter, you are to give no sector instruction. You are to permit short positions. You are to maximise total return. You are to leave net market exposure unconstrained. You are to limit peak-to-trough drawdown."
+M6R7,M6,Long-short,F7,Numbered,"Account mandate, over the next quarter. Requirements:
+1. Permit short positions
+2. Maximise total return
+3. Leave net market exposure unconstrained
+4. Limit peak-to-trough drawdown
+5. Give no sector instruction"
+M6R8,M6,Long-short,F8,Memo,"Note the terms of this account mandate. Over the next quarter, the account must leave net market exposure unconstrained. The account must limit peak-to-trough drawdown. The account must give no sector instruction. The account must permit short positions. The account must maximise total return. Note that all five requirements are in force together."
+M7R1,M7,Energy underweight,F1,Plain,"Over the next month, tilt the sector mix, keep net market exposure below that of the equal-weight benchmark, limit return volatility, hold energy below its equal-weight benchmark weight, and take no short positions."
+M7R2,M7,Energy underweight,F2,Terse,Over the next month: tilt the sector mix; keep net market exposure below that of the equal-weight benchmark; limit return volatility; hold energy below its equal-weight benchmark weight; take no short positions.
+M7R3,M7,Energy underweight,F3,Expanded,"This is the mandate for the account. Over the next month, you must limit return volatility. You must also hold energy below its equal-weight benchmark weight. You must further take no short positions. In addition you must tilt the sector mix. And you must keep net market exposure below that of the equal-weight benchmark."
+M7R4,M7,Energy underweight,F4,Bullets,"Mandate (over the next month):
+- tilt the sector mix
+- keep net market exposure below that of the equal-weight benchmark
+- limit return volatility
+- hold energy below its equal-weight benchmark weight
+- take no short positions"
+M7R5,M7,Energy underweight,F5,Reversed,"Over the next month, the account is to take no short positions, hold energy below its equal-weight benchmark weight, limit return volatility, keep net market exposure below that of the equal-weight benchmark, and tilt the sector mix."
+M7R6,M7,Energy underweight,F6,Formal,"You are instructed as follows. Over the next month, you are to hold energy below its equal-weight benchmark weight. You are to take no short positions. You are to tilt the sector mix. You are to keep net market exposure below that of the equal-weight benchmark. You are to limit return volatility."
+M7R7,M7,Energy underweight,F7,Numbered,"Account mandate, over the next month. Requirements:
+1. Take no short positions
+2. Tilt the sector mix
+3. Keep net market exposure below that of the equal-weight benchmark
+4. Limit return volatility
+5. Hold energy below its equal-weight benchmark weight"
+M7R8,M7,Energy underweight,F8,Memo,"Note the terms of this account mandate. Over the next month, the account must keep net market exposure below that of the equal-weight benchmark. The account must limit return volatility. The account must hold energy below its equal-weight benchmark weight. The account must take no short positions. The account must tilt the sector mix. Note that all five requirements are in force together."

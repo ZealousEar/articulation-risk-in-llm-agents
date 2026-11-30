@@ -1,0 +1,14 @@
+{
+  "valid_target_replies": 2236,
+  "wording_sd_bp": 537.9369186153949,
+  "sensitivity_low_bp": 227.78264668516277,
+  "sensitivity_high_bp": 733.1165704224954,
+  "redraws": 10000,
+  "seed": 20260731,
+  "ms_between_wording": 0.11765178254821278,
+  "ms_within_cell": 0.002112940784741739,
+  "ms_between_mandate": 33.84665860058732,
+  "harmonic_cell_count": 39.926873857404026,
+  "between_mandate_variance": 0.10559619236187837,
+  "same_text_sd_bp": 9.88211768997889
+}
