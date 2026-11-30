@@ -10,7 +10,7 @@ MSc dissertation, University of Bristol, 2026, Farhad Chichgar.
 
 ## Summary
 
-Working with LLM agents made me think about the optimal ways of prompting them, in terms of instructions and how we convey them. It felt like a black box, so I wanted to understand them more intuitively, or rather put some empirical grounding behind behaviours we feel are intuitive when interacting with LLMs. I took this curiosity into my Master's thesis, which was a sensitivity study on the 'Articulation Risk of LLM Trading Agents'. I wrote seven mandates (trading instructions, like a portfolio manager might give to their analysts), each in eight different phrasings (bulleted lists, paragraphs, terse, memo, etc.), while keeping every requirement phrase word for word. It was an interesting result, as the noise averaged out when I reran the LLMs over 2,000+ calls, but the phrasing's effect didn't, and yet I could only ever show to what extent the portfolio moved, never why.
+Working with LLM agents made me think about the optimal ways of prompting them, in terms of instructions and how we convey them. It felt like a black box, so I wanted to understand them more intuitively, or rather put some empirical grounding behind behaviours we feel are intuitive when interacting with LLMs. I took this curiosity into my Master's thesis, which was a sensitivity study on the 'Articulation Risk of LLM Trading Agents'. I wrote seven mandates (trading instructions, like a portfolio manager might give to their analysts), each in eight different phrasings (bulleted lists, paragraphs, terse, memo, etc.), while keeping every requirement phrase word for word. It was an interesting result, as the noise shrank when I reran the LLMs over 2,000+ calls, but the phrasing's effect didn't, and yet I could only ever show to what extent the portfolio moved, never why.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/one-mandate-eight-wordings-dark.png">
@@ -66,18 +66,18 @@ flowchart LR
 Presentation appears to influence market exposure proposals; however, we cannot claim that this effect is statistically significant. After adjusting for the response variation revealed by collecting multiple responses, the pooled within-mandate standard deviation across presentations is 0.0538 beta or 538 basis points of net market beta. The sensitivity range of [228, 733] bp is not a confidence interval. I had specified before data collection that I wanted at least 0.10 beta, with a lower endpoint of at least 0.05 beta, and this condition was not met, so I reported the measured size for this setup.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="figures/mandate-ranges-dark.png">
-  <img src="figures/mandate-ranges.png" alt="Two panels for the seven mandates. A: the eight wording means of each mandate on a net market exposure axis, with the benchmark at 0.91 and market at 1.00. B: bar chart of the wording range per mandate in bp, from 169.25 for Balanced to 2,808.25 for Tech de-risk, plus the fresh reread gap of 3,327.5 bp for the selected Tech de-risk pair.">
-</picture>
-
-*Figure 4.2: Mean exposure and wording range.*
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/exposure-by-wording-dark.png">
   <img src="figures/exposure-by-wording.png" alt="Line chart: for each of the seven mandates, how far each of the eight wordings sits above or below that mandate's mean exposure, in bp. The lines cross, so no wording is consistently high or low across mandates.">
 </picture>
 
 *Figure 4.1: Wording effects across mandates.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/mandate-ranges-dark.png">
+  <img src="figures/mandate-ranges.png" alt="Two panels for the seven mandates. A: the eight wording means of each mandate on a net market exposure axis, with the benchmark at 0.91 and market at 1.00. B: bar chart of the wording range per mandate in bp, from 169.25 for Balanced to 2,808.25 for Tech de-risk, plus the fresh reread gap of 3,327.5 bp for the selected Tech de-risk pair.">
+</picture>
+
+*Figure 4.2: Mean exposure and wording range.*
 
 ## Caveats
 
