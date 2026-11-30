@@ -7,7 +7,9 @@ authors:
     given-names: Farhad
     email: 3000.farhad@gmail.com
 repository-code: "https://github.com/ZealousEar/articulation-risk-in-llm-agents"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 date-released: 2026-11-30
 preferred-citation:
   type: thesis
